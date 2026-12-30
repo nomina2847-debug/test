@@ -215,13 +215,13 @@ body {
     text-align: center;
     text-transform: uppercase;
     color: #404149;
-    margin-bottom: 60px;
+    margin-bottom: 50px;
 }
 
 .about-flex {
     width: 100%;
     display: flex;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
     gap: 30px;
 }
 
@@ -262,20 +262,214 @@ body {
     margin: 0;
 }
 
+.request {
+    background-color: var(--accent-color);
+    padding-top: 30px;
+    padding-bottom: 45px;
+}
+
+.request_flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.request_left {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.request_h4 {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-size: 48px;
+    line-height: 70px;
+    letter-spacing: 0.05em;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--white-color);
+}
+
+.request_h5 {
+    font-family: 'Oswald';
+    font-style: normal;
+    font-size: 24px;
+    line-height: 36px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--white-color);
+    font-weight: bold;
+}
+
+.request_right img {
+    width: 18px;
+    height: 21px;
+}
+
+.request_btn {
+    margin-top: 29px;
+    display: flex;
+    gap: 15px;
+    border: none;
+    padding: 14px 30px;
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--dark-color);
+}
+
+.services {
+    padding: 150px 0;
+    padding-top: 145px;
+}
+
+.section-h2,
+.services-h4 {
+    color: var(--dark-color);
+    text-align: center;
+}
+
+.section-h2 {
+    margin-bottom: 50px;
+    font-family: 'Oswald';
+    font-style: normal;
+    font-size: 36px;
+    line-height: 53px;
+    text-transform: uppercase;
+}
+
+.services-h4 {
+    margin: 0 auto;
+    max-width: 172px;
+    text-transform: uppercase;
+    font-family: 'Oswald';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 21px;
+    line-height: 31px;
+    text-align: center;
+    letter-spacing: 0.02em;
+    color: var(--dark-color);
+}
+
+.services_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    justify-items: center;
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.services_grid-item {
+    padding: 59px 0;
+    width: 350px;
+    background-color: var(--baground-color);
+}
+
+.services_icon {
+    margin: 0 auto;
+    margin-bottom: 26px;
+}
+
+.portfolio_grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 0;
+    justify-items: center;
+}
+
 @media screen and (max-width: 1280px) {
+    .about {
+        padding: 450px 15px 110px 15px;
+    }
+
     .about_grid {
         grid-template-columns: repeat(2, 1fr);
         grid-template-rows: repeat(2, 1fr);
     }
+
+    .request {
+        padding: 30px 15px;
+    }
+
+    .services {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .services_grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 1fr);
+    }
+
+    .services_grid-item {
+        width: 100%;
+    }
+
+    .portfolio_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 1028px) {
+    .request {
+        padding: 30px 15px;
+    }
+
+    .header {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
 }
 
 @media screen and (max-width: 768px) {
+    .about {
+        padding-top: 150px;
+        padding-bottom: 80px;
+    }
+
+    .about-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
     .info {
         position: relative;
+        padding: 30px 0;
     }
 
     .about_grid {
         grid-template-columns: repeat(1, 1fr);
         grid-template-rows: repeat(4, 1fr);
+    }
+
+    .request_flex {
+        flex-wrap: wrap;
+    }
+
+    .services_grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .services_grid-item {
+        max-width: 400px;
+    }
+
+    .portfolio_grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .h1 {
+        font-size: 40px;
+        line-height: 70px;
     }
 }
